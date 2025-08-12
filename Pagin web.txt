@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Encanto: Celebra tus Fiestas con nosotros</title>
+    
+    <style>
+        /*
+        ==================== ESTILOS GLOBALES Y TIPOGRAFÍA ====================
+        Define el estilo general de la página, fuentes y colores de fondo.
+        */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #fce4ec; /* Rosa muy claro, casi blanco */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h4 {
+            font-family: 'Playfair Display', serif;
+            color: #880e4f; /* Guinda oscuro para los títulos */
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ec407a; /* Raya debajo del título */
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 1em;
+            text-align: justify;
+        }
+
+        strong {
+            color: #d81b60; /* Rosa brillante para destacar texto */
+            font-weight: bold;
+        }
+        
+        em {
+            color: #4a148c; /* Morado para el texto en cursiva */
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #f06292;
+            margin: 40px 0;
+        }
+
+        /*
+        ==================== ESTILOS DE CABECERA ====================
+        Estilo para el encabezado principal de la página.
+        */
+        header {
+            background-color: #fff8e1; /* Amarillo pálido */
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-bottom: 5px solid #d81b60;
+        }
+
+        header img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /*
+        ==================== ESTILOS DE SECCIONES ====================
+        Estilo para los diferentes bloques de contenido.
+        */
+        section {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #fff8e1;
+            margin-bottom: 10px;
+            padding: 10px 15px;
+            border-left: 4px solid #f06292;
+            border-radius: 5px;
+        }
+
+        /*
+        ==================== ESTILOS PARA IMÁGENES EN GALERÍA ====================
+        Las imágenes en una galería se verán más organizadas.
+        */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery img:hover {
+            transform: scale(1.05); /* Efecto para que la imagen se agrande al pasar el cursor */
+        }
+
+        /*
+        ==================== ESTILOS DE BOTÓN DE CONTACTO ====================
+        Un botón que resalta para la acción de contacto.
+        */
+        .contact-button {
+            display: inline-block;
+            background-color: #e94e77;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        .contact-button:hover {
+            background-color: #d81b60;
+            transform: translateY(-2px);
+        }
+
+        /*
+        ==================== ESTILOS DE PIE DE PÁGINA ====================
+        El footer o pie de página.
+        */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f06292;
+            color: white;
+            margin-top: 40px;
+            border-top: 5px solid #d81b60;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>DULCE ENCANTO</h1>
+            <h2>VEN Y CELEBRA TUS FIESTAS CON NOSOTROS!!</h2>
+            <img src="img/imagen15.jpg" alt="Imagen principal de Dulce Encanto" width="600" height="400">
+        </header>
+
+        <main>
+            <section id="acerca-de">
+                <h2>¿QUÉ OFRECEMOS?</h2>
+                <p>En <strong>Dulce Encanto</strong> transformamos cada evento en una experiencia <em>única</em>, deliciosa y llena de momentos inolvidables. Nuestro compromiso es darte un servicio de calidad, rápido y con el toque especial que hará sonreír a todos tus invitados.
+                Imagina un carrito elegante y versátil, con nuestro logo frontal iluminado <strong>"Dulce Encanto Snacks"</strong>, listo para robar miradas y convertirse en el centro de atención.</p>
+
+                <p>🎉 <strong>Dulce Encanto</strong>: más que snacks, creamos momentos para recordar.</p>
+
+                <p>BARRA DE SNACK:</p>
+                <ul>
+                    <li><strong>15 Topping</strong> a eligir</li>
+                    <li><strong>Salsas a gusto:</strong> Valentina, botanera, chamoy, miguelito y tajín</li>
+                    <li><strong>Limón y sal</strong></li>
+                    <li><strong>Desechables:</strong> vasos, tenedores y servilletas</li>
+                    <li><strong>Barra de madera</strong></li>
+                    <li><strong>2 horas de servicio</strong></li>
+                    <li><strong>Personal uniformado</strong></li>
+                    
+                </ul>
+            </section>
+
+            <hr>
+
+            <section id="barra-de-snack-detalles">
+                <h2>BARRA DE SNACK</h2>
+
+      <img src="img/imagen21.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+      <img src="img/imagen19.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+      <img src="img/imagen23.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+      <img src="img/imagen20.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+      <img src="img/imagen25.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+      <img src="img/imagen24.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="400">
+<img src="img/imagen22.jpg" alt="Imagen principal de Dulce Encanto" width="400" height="800">
+
+      
+
+
+                <h4>¿Quieres que tus invitados disfruten de una experiencia culinaria única e inolvidable?</h4>
+                <p>Nuestra barra no es solo un puesto de comida, es un centro de atención diseñado para deslumbrar. Con un diseño moderno y llamativo, realzado con luces vibrantes, crearemos un ambiente festivo que cautivará a todos.</p>
+                <p>Pero la magia no termina ahí. Te ofrecemos la posibilidad de personalizar hasta 15 especialidades de snacks para que se adapten perfectamente al gusto y temática de tu evento. Desde opciones dulces y saladas, hasta alternativas saludables, trabajaremos contigo para crear un menú que sorprenda y deleite a cada paladar.</p>
+                <p>Imagina la cara de tus invitados al descubrir una selección pensada exclusivamente para ellos, presentada de forma impecable. Ya sea una boda, un cumpleaños, un evento corporativo o cualquier celebración especial, nuestra barra de snacks será el toque distintivo que elevará tu evento al siguiente nivel.</p>
+                <p>¡No dejes que tu evento sea uno más! Contáctanos hoy mismo para diseñar la barra de snacks que tus invitados no dejarán de comentar.</p>
+            </section>
+
+            <hr>
+
+            <section>
+                <h2>NIEVES ARTESANALES</h2>
+                <p>En <strong>Dulce Encanto Snacks</strong> no solo hacemos nieves… creamos momentos que se quedan en el corazón. Cada cucharada de nuestras nieves artesanales es una invitación a detener el tiempo, cerrar los ojos y dejarte llevar por una explosión de sabor, frescura y emoción.</p>
+                <div class="gallery">
+                    <img src="img/imagen2.jpg" alt="Nieve artesanal 1">
+                    <img src="img/imagen3.jpg" alt="Nieve artesanal 2">
+                    <img src="img/imagen4.jpg" alt="Nieve artesanal 3">
+                    <img src="img/imagen5.jpg" alt="Nieve artesanal 4">
+                    <img src="img/imagen6.jpg" alt="Nieve artesanal 5">
+                </div>
+                <p>No importa si estás organizando un evento, quieres sorprender a alguien especial o simplemente regalarte un momento de felicidad... nuestras nieves están hechas para emocionar, compartir y enamorar. Con Dulce Encanto, cada cucharada es un festejo.</p>
+                
+                <hr>
+
+                <h2>POLVORONES ARTESANALES</h2>
+                <p>En Dulce Encanto Snacks, elaboramos nuestros polvorones artesanales con el mismo cuidado, cariño y dedicación con los que lo haría una abuela. Cada uno es una pequeña joya de repostería que se deshace delicadamente en tu boca, liberando un sabor auténtico que enamora. Disponibles en tres exquisitas variedades: <strong>vainilla, nuez y chocolate</strong>.</p>
+                <div class="gallery">
+                    <img src="img/imagen7.jpg" alt="Polvorón de vainilla">
+                    <img src="img/imagen8.jpg" alt="Polvorón de nuez">
+                    <img src="img/imagen9.jpg" alt="Polvorón de chocolate">
+                </div>
+                <p>Porque hay sabores que no deben perderse. Porque hay momentos que merecen ser dulces. Nuestros polvorones son la dulce tradición que no puede faltar.</p>
+
+                <hr>
+
+                <h2>DESAYUNOS PARA TU EVENTO</h2>
+<font color="Red"><h3><b>Despierta sonrisas desde el primer bocado!!</b><h3></font>
+                <div class="gallery">
+                    <img src="img/imagen10.jpg" alt="Desayuno especial 1">
+                    <img src="img/imagen11.jpg" alt="Desayuno especial 2">
+                    <img src="img/imagen12.jpg" alt="Desayuno especial 3">
+                    <img src="img/imagen13.jpg" alt="Desayuno especial 4">
+                    <img src="img/imagen16.jpg" alt="Imagen principal de Dulce Encanto" width="600" height="400">
+                    <img src="img/imagen17.jpg" alt="Imagen principal de Dulce Encanto" width="600" height="400">
+    
+
+                </div>
+                <p>En Dulce Encanto Snacks, creemos que no hay mejor forma de comenzar el día. Cada desayuno es un detalle cuidadosamente preparado con una presentación encantadora y festiva, ideal para sorprender en cumpleaños, celebrar logros o simplemente consentir a alguien.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Puedes contactarme en mi número telefónico:</p>
+            <a href="tel:2284969400" class="contact-button">2284969400</a>
+        </section>
+        <p>🎉 <strong>Dulce Encanto</strong>: más que snacks, creamos momentos para recordar.</p>
+    </footer>
+
+</body>
+</html>
